@@ -1,0 +1,6 @@
+{
+  "name": "Trạm Y tế xã Sóc Sơn - Đăng ký lấy số khám bệnh",
+  "description": "Hệ thống đăng ký lấy số khám chữa bệnh trước và quản lý xếp hàng tự động cho Trạm Y tế xã Sóc Sơn dành cho mọi người dân.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

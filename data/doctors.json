@@ -1,0 +1,65 @@
+[
+  {
+    "id": "DOC-101",
+    "name": "Nguyễn Văn Minh",
+    "role": "Bác sĩ",
+    "departmentId": "general",
+    "phone": "0981234567",
+    "isOnDuty": true,
+    "notes": "Trực ca sáng & chiều",
+    "createdAt": "2026-07-25T18:13:26.349Z"
+  },
+  {
+    "id": "DOC-102",
+    "name": "Trần Thị Thu",
+    "role": "Y sĩ",
+    "departmentId": "vaccine",
+    "phone": "0912345678",
+    "isOnDuty": true,
+    "notes": "Phụ trách tiêm chủng mở rộng",
+    "createdAt": "2026-07-25T18:13:26.350Z"
+  },
+  {
+    "id": "DOC-103",
+    "name": "Lê Hoàng Nam",
+    "role": "Bác sĩ Chuyên khoa",
+    "departmentId": "chronic",
+    "specialtyType": "Tim Mạch",
+    "phone": "0978901234",
+    "isOnDuty": true,
+    "notes": "Khám tim mạch & tăng huyết áp",
+    "createdAt": "2026-07-25T18:13:26.350Z"
+  },
+  {
+    "id": "DOC-104",
+    "name": "Phạm Thanh Hương",
+    "role": "Bác sĩ",
+    "departmentId": "maternal",
+    "phone": "0934567890",
+    "isOnDuty": true,
+    "notes": "Khám thai & tư vấn sức khỏe mẹ bé",
+    "createdAt": "2026-07-25T18:13:26.350Z"
+  },
+  {
+    "id": "DOC-105",
+    "name": "Vũ Đức Anh",
+    "role": "Bác sĩ Chuyên khoa",
+    "departmentId": "specialty",
+    "specialtyType": "Tai Mũi Họng",
+    "phone": "0987654321",
+    "isOnDuty": true,
+    "notes": "Khám & điều trị bệnh lý Tai Mũi Họng",
+    "createdAt": "2026-07-25T18:13:26.350Z"
+  },
+  {
+    "id": "DOC-106",
+    "name": "Nguyễn Thị Mai",
+    "role": "Bác sĩ Chuyên khoa",
+    "departmentId": "specialty",
+    "specialtyType": "Y Học Cổ Truyền & Châm Cứu",
+    "phone": "0911223344",
+    "isOnDuty": true,
+    "notes": "Châm cứu, bấm huyệt & vật lý trị liệu",
+    "createdAt": "2026-07-25T18:13:26.350Z"
+  }
+]
